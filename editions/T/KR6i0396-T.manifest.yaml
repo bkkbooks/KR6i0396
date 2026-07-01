@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0396/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0396/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說樓閣正法甘露鼓經
+  identifiers:
+    krp: KR6i0396
+    cbeta: T16n0704
+    cbeta_old_id: T16n0704
+    authorityid: CA0002122
+    json_key: T0704
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T16/T16n0704.xml
+    old_id: T16n0704
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0396_000-T.yaml, hash: 'sha256:7cbea7b3d637351e00d280a9c5c3409baee37f463fe626f29b37d00936009964'}
+  - {seq: 1, filename: KR6i0396_001-T.yaml, hash: 'sha256:742f4a12861b7c84cf3f1cd3ab95e85493293b3baafd28b25175af66dc6c7867'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0396_000-T.markers.yaml, hash: 'sha256:a19cf1c8bfe4e72b02827dc1bc19eac12879649a9d6c3f97968db1ee9dc7eda8'}
+  - {seq: 1, role: markers, filename: assets/KR6i0396_001-T.markers.yaml, hash: 'sha256:d4132bd080c9ba7f8b349cde77a37669b52c54a50a588120aa8be53b5944f308'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0396_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1716
+  label: 佛說樓閣正法甘露鼓經
+  type: juan
+  level: 1
+hash: sha256:5a9feccb1368ee2d109ccf01e52226697ec895428c23469ef6b558f196a0941d
