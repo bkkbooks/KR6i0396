@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0396_000.yaml, hash: 'sha256:7cbea7b3d637351e00d280a9c5c3409baee37f463fe626f29b37d00936009964'}
-  - {seq: 1, filename: KR6i0396_001.yaml, hash: 'sha256:91f2909ecefeb7952104a8f2b614b04e5ee465519641cac519f2e449b0841131'}
+  - {seq: 1, filename: KR6i0396_001.yaml, hash: 'sha256:742f4a12861b7c84cf3f1cd3ab95e85493293b3baafd28b25175af66dc6c7867'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0396_001.markers.yaml, hash: 'sha256:cfe7a59dca77e82dec22de7d4cabb586838fb3977bd06a171ecc759dd1d26c48'}
+  - {seq: 0, role: markers, filename: assets/KR6i0396_000.markers.yaml, hash: 'sha256:fa982ebd796850a296f1523efa1449f64cc787f79d919b6d4413e3b17f7c83e6'}
+  - {seq: 1, role: markers, filename: assets/KR6i0396_001.markers.yaml, hash: 'sha256:72494f152eb51e2c9fe27711179042400cf439616a6b94fa309a16f0729a3b56'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 佛說樓閣正法甘露鼓經
   type: juan
   level: 1
-hash: sha256:25555136367e181915d71f2f4fae4bb847d58056adf232cf11f026f565e41724
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:877c02622a946815ff29ff17f2c7bdc4a63d75512185ee839f8a01c52097aded
