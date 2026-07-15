@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0396/v1
 canonical_location: https://kanripo.org/bkk/KR6i0396/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說樓閣正法甘露鼓經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0396_000.yaml, hash: 'sha256:7cbea7b3d637351e00d280a9c5c3409baee37f463fe626f29b37d00936009964'}
-  - {seq: 1, filename: KR6i0396_001.yaml, hash: 'sha256:742f4a12861b7c84cf3f1cd3ab95e85493293b3baafd28b25175af66dc6c7867'}
+  - {seq: 1, filename: KR6i0396_001.yaml, hash: 'sha256:8514292d551f43f7a94955502aa526b75b577a219ad390466ec94d142ad28e44'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0396_000.markers.yaml, hash: 'sha256:fa982ebd796850a296f1523efa1449f64cc787f79d919b6d4413e3b17f7c83e6'}
-  - {seq: 1, role: markers, filename: assets/KR6i0396_001.markers.yaml, hash: 'sha256:72494f152eb51e2c9fe27711179042400cf439616a6b94fa309a16f0729a3b56'}
+  - {seq: 1, role: markers, filename: assets/KR6i0396_001.markers.yaml, hash: 'sha256:d69e533390fdb846ac86c9707e310c5cee9d57dd239de95bcfde8837f18e0265'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 佛說樓閣正法甘露鼓經
   type: juan
   level: 1
-hash: sha256:877c02622a946815ff29ff17f2c7bdc4a63d75512185ee839f8a01c52097aded
+hash: sha256:58670cde37dd04d7d0fcf30168a9f7682dc569fec95d576dfb036facbae9ed20
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
